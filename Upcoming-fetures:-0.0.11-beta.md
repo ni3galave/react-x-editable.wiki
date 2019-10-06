@@ -1,0 +1,1 @@
+submitOnReturn prop https://github.com/ni3galave/react-x-editable/pull/25/files
